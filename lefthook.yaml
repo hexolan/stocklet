@@ -1,0 +1,6 @@
+pre-commit:
+  jobs:
+    - name: lint commit msg
+      run: go tool commitlint lint
+    - name: lint protobufs
+      run: buf lint
